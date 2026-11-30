@@ -282,3 +282,42 @@ header { background: #191919; border-bottom: 2px solid #ffff54; }
 /* Contraste du texte sur le fond BASIC lumineux */
 .cover .lead, .section.alt .sectionhead p, .section.alt .placeholder-note, .section.alt .count, .section.alt .empty { color: #fff; text-shadow: 0 1px 3px #00282d, 0 0 5px #00282d; }
 .cover-title, .section.alt h2 { text-shadow: 0 2px 3px #00282d, 0 0 8px #00383d; }
+
+/* MO5 CRT — Encadrés sombres translucides */
+
+.hero h1,
+.hero .lead,
+#collection .sectionhead,
+#collection .placeholder-note,
+#collection .count,
+#collection .empty,
+#about .wrap {
+  background: rgba(0, 20, 25, 0.85);
+  border: 1px solid rgba(0, 255, 255, 0.45);
+  border-radius: 8px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  color: #f0f0f0;
+}
+
+/* Lisibilité des textes */
+
+.cover-kicker,
+.hero .lead,
+.sectionhead p,
+#about .lead,
+#about .muted,
+#collection .placeholder-note,
+#collection .count {
+  color: #f0f0f0;
+  text-shadow: none;
+}
+
+/* Conservation des titres jaunes */
+
+.cover-title,
+.sectionhead h2,
+#about h2 {
+  color: #ffff54;
+  text-shadow: none;
+}
