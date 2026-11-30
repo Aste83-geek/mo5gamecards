@@ -258,23 +258,23 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 body,.cover,.section.alt{background-color:var(--bg);background-image:linear-gradient(#30303055 1px,transparent 1px),linear-gradient(90deg,#30303055 1px,transparent 1px);background-size:28px 28px}
 .cover::before,.cover::after{display:none}header{background:#191919f5;border-bottom:2px solid var(--yellow)}.cover-title{color:var(--yellow)}.cover-kicker{border-color:var(--border)}.sectionhead{border-color:var(--yellow)}.tile{border:2px solid var(--border);background:var(--panel)}.tile:hover{border-color:var(--yellow)}.tile h3{color:var(--yellow)}.play{background:#242424;color:#bcbcbc;border-color:#706661}.btn{color:#080808}.btn.secondary{color:var(--yellow);border-color:var(--border)}.hero-art img{border:1px solid var(--border)}.field{background:#191919}.tile-actions button{background:#242424}.tile-actions button:hover{color:var(--yellow);border-color:var(--yellow)}
 
-/* Thomson CRT Vintage Plus — texture statique derrière le contenu */
+/* MO5 BASIC CRT — reflets cyan, interface jaune */
 body, .cover, .section.alt {
-  background-color: #161616;
+  background-color: #101b1e;
   background-image:
-    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #ffffff12 2px, #ffffff12 3px, transparent 3px, transparent 6px),
-    radial-gradient(ellipse at 50% 45%, #48472d 0%, #30302b 35%, #191919 65%, #080808 100%);
+    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #55dde51c 2px, #55dde51c 3px, transparent 3px, transparent 6px),
+    radial-gradient(ellipse at 50% 45%, #23515b 0%, #17363e 35%, #101c20 65%, #05090b 100%);
   background-size: auto;
   background-repeat: repeat, no-repeat;
 }
 .cover {
   background-image:
-    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #ffffff16 2px, #ffffff16 3px, transparent 3px, transparent 6px),
-    radial-gradient(ellipse at 50% 58%, #666139 0%, #39382a 32%, #202020 58%, #080808 95%);
+    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #55dde526 2px, #55dde526 3px, transparent 3px, transparent 6px),
+    radial-gradient(ellipse at 50% 58%, #327b87 0%, #20464f 32%, #10262c 58%, #05090b 95%);
   border-bottom: 1px solid #706661;
   box-shadow: inset 0 0 85px 18px #0009;
 }
 header { background: #191919; border-bottom: 2px solid #ffff54; }
 .section.alt { border-color: #494642; }
-.cover-title { text-shadow: 0 0 8px #ffff5470, 0 0 24px #ffff5438, 0 3px 0 #000; }
-.hero-art img { box-shadow: 0 12px 30px #000c, 0 0 36px #ffff5438; }
+.cover-title { text-shadow: 0 0 8px #55dde570, 0 0 24px #55dde548, 0 3px 0 #000; }
+.hero-art img { box-shadow: 0 12px 30px #000c, 0 0 36px #55dde548; }
