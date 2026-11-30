@@ -260,21 +260,25 @@ body,.cover,.section.alt{background-color:var(--bg);background-image:linear-grad
 
 /* MO5 BASIC CRT — reflets cyan, interface jaune */
 body, .cover, .section.alt {
-  background-color: #101b1e;
+  background-color: #00666f;
   background-image:
-    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #55dde51c 2px, #55dde51c 3px, transparent 3px, transparent 6px),
-    radial-gradient(ellipse at 50% 45%, #23515b 0%, #17363e 35%, #101c20 65%, #05090b 100%);
+    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #00ffff38 2px, #00ffff38 3px, transparent 3px, transparent 6px),
+    radial-gradient(ellipse at 50% 45%, #00c9d4 0%, #009ba5 35%, #00666f 65%, #00383d 100%);
   background-size: auto;
   background-repeat: repeat, no-repeat;
 }
 .cover {
   background-image:
-    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #55dde526 2px, #55dde526 3px, transparent 3px, transparent 6px),
-    radial-gradient(ellipse at 50% 58%, #327b87 0%, #20464f 32%, #10262c 58%, #05090b 95%);
+    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #00ffff40 2px, #00ffff40 3px, transparent 3px, transparent 6px),
+    radial-gradient(ellipse at 50% 58%, #00ffff 0%, #00bfcf 32%, #00858e 58%, #00383d 95%);
   border-bottom: 1px solid #706661;
-  box-shadow: inset 0 0 85px 18px #0009;
+  box-shadow: inset 0 0 85px 18px #0005;
 }
 header { background: #191919; border-bottom: 2px solid #ffff54; }
 .section.alt { border-color: #494642; }
-.cover-title { text-shadow: 0 0 8px #55dde570, 0 0 24px #55dde548, 0 3px 0 #000; }
-.hero-art img { box-shadow: 0 12px 30px #000c, 0 0 36px #55dde548; }
+.cover-title { text-shadow: 0 0 8px #00ffff90, 0 0 24px #00ffff65, 0 3px 0 #000; }
+.hero-art img { box-shadow: 0 12px 30px #000c, 0 0 36px #00ffff65; }
+
+/* Contraste du texte sur le fond BASIC lumineux */
+.cover .lead, .section.alt .sectionhead p, .section.alt .placeholder-note, .section.alt .count, .section.alt .empty { color: #fff; text-shadow: 0 1px 3px #00282d, 0 0 5px #00282d; }
+.cover-title, .section.alt h2 { text-shadow: 0 2px 3px #00282d, 0 0 8px #00383d; }
