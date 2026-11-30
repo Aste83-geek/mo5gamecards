@@ -258,17 +258,23 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 body,.cover,.section.alt{background-color:var(--bg);background-image:linear-gradient(#30303055 1px,transparent 1px),linear-gradient(90deg,#30303055 1px,transparent 1px);background-size:28px 28px}
 .cover::before,.cover::after{display:none}header{background:#191919f5;border-bottom:2px solid var(--yellow)}.cover-title{color:var(--yellow)}.cover-kicker{border-color:var(--border)}.sectionhead{border-color:var(--yellow)}.tile{border:2px solid var(--border);background:var(--panel)}.tile:hover{border-color:var(--yellow)}.tile h3{color:var(--yellow)}.play{background:#242424;color:#bcbcbc;border-color:#706661}.btn{color:#080808}.btn.secondary{color:var(--yellow);border-color:var(--border)}.hero-art img{border:1px solid var(--border)}.field{background:#191919}.tile-actions button{background:#242424}.tile-actions button:hover{color:var(--yellow);border-color:var(--yellow)}
 
-/* Thomson CRT Vintage — fond statique, sans filtre sur les cartes */
+/* Thomson CRT Vintage Plus — texture statique derrière le contenu */
 body, .cover, .section.alt {
-  background-color: #101010;
-  background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.24) 0px, rgba(0,0,0,.24) 1px, transparent 1px, transparent 4px), radial-gradient(ellipse at 50% 40%, #292923 0%, #171717 48%, #080808 100%);
+  background-color: #161616;
+  background-image:
+    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #ffffff12 2px, #ffffff12 3px, transparent 3px, transparent 6px),
+    radial-gradient(ellipse at 50% 45%, #48472d 0%, #30302b 35%, #191919 65%, #080808 100%);
   background-size: auto;
   background-repeat: repeat, no-repeat;
 }
 .cover {
-  background-image: repeating-linear-gradient(0deg, rgba(0,0,0,.24) 0px, rgba(0,0,0,.24) 1px, transparent 1px, transparent 4px), radial-gradient(ellipse at 50% 65%, #393723 0%, #1b1b18 38%, #080808 85%);
+  background-image:
+    repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #ffffff16 2px, #ffffff16 3px, transparent 3px, transparent 6px),
+    radial-gradient(ellipse at 50% 58%, #666139 0%, #39382a 32%, #202020 58%, #080808 95%);
   border-bottom: 1px solid #706661;
+  box-shadow: inset 0 0 85px 18px #0009;
 }
 header { background: #191919; border-bottom: 2px solid #ffff54; }
 .section.alt { border-color: #494642; }
-.hero-art img { box-shadow: 0 12px 30px #000c, 0 0 24px #ffff5412; }
+.cover-title { text-shadow: 0 0 8px #ffff5470, 0 0 24px #ffff5438, 0 3px 0 #000; }
+.hero-art img { box-shadow: 0 12px 30px #000c, 0 0 36px #ffff5438; }
