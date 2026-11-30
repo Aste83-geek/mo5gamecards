@@ -335,3 +335,11 @@ footer { background: #080808; border-top: 1px solid #464646; }
 .social-links a { color: var(--muted); text-decoration: none; padding: 8px 0; }
 .social-links a:hover, .social-links a:focus-visible { color: var(--yellow); text-decoration: underline; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--yellow); outline-offset: 4px; }
+
+/* Contact : illustration MO5 */
+#contact .contact-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr); align-items: center; gap: clamp(24px, 5vw, 64px); }
+#contact .contact-keyboard { display: block; width: 100%; max-width: 420px; height: auto; justify-self: center; }
+@media (max-width: 700px) {
+  #contact .contact-layout { grid-template-columns: 1fr; }
+  #contact .contact-keyboard { max-width: 280px; }
+}
