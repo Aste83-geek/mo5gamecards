@@ -255,11 +255,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 :root{--bg:#151515;--panel:#292929;--yellow:#ffff54;--gold:#ffff54;--accent:var(--gold)} .play{margin-top:auto;width:100%;background:#77c99518;color:#a8c6b3;border:1px solid #587765;padding:9px;border-radius:4px;font-weight:700;cursor:not-allowed}.card-face img{aspect-ratio:744/1039;object-fit:contain}.hero-art img{aspect-ratio:744/1039;object-fit:contain}.sectionhead{padding-bottom:12px}.tile .play{margin-top:auto}.placeholder-note{font-size:.85rem;color:var(--muted)}[hidden]{display:none!important}
 /* MO5 Retro Collection */
 :root{--bg:#080808;--panel:#191919;--panel2:#242424;--ink:#f0f0f0;--muted:#bcbcbc;--yellow:#ffff54;--gold:#ffff54;--accent:var(--gold);--border:#706661}
-body,.cover,.section.alt{background-color:var(--bg);background-image:linear-gradient(#30303055 1px,transparent 1px),linear-gradient(90deg,#30303055 1px,transparent 1px);background-size:28px 28px}
+.cover{background-color:var(--bg)}
 .cover::before,.cover::after{display:none}header{background:#191919f5;border-bottom:2px solid var(--yellow)}.cover-title{color:var(--yellow)}.cover-kicker{border-color:var(--border)}.sectionhead{border-color:var(--yellow)}.tile{border:2px solid var(--border);background:var(--panel)}.tile:hover{border-color:var(--yellow)}.tile h3{color:var(--yellow)}.play{background:#242424;color:#bcbcbc;border-color:#706661}.btn{color:#080808}.btn.secondary{color:var(--yellow);border-color:var(--border)}.hero-art img{border:1px solid var(--border)}.field{background:#191919}.tile-actions button{background:#242424}.tile-actions button:hover{color:var(--yellow);border-color:var(--yellow)}
 
 /* MO5 BASIC CRT — reflets cyan, interface jaune */
-body, .cover, .section.alt {
+.cover {
   background-color: #00666f;
   background-image:
     repeating-linear-gradient(to bottom, #0009 0px, #0009 2px, #00ffff38 2px, #00ffff38 3px, transparent 3px, transparent 6px),
@@ -280,5 +280,19 @@ header { background: #191919; border-bottom: 2px solid #ffff54; }
 .hero-art img { box-shadow: 0 12px 30px #000c, 0 0 36px #00ffff65; }
 
 /* Contraste du texte sur le fond BASIC lumineux */
-.cover .lead, .section.alt .sectionhead p, .section.alt .placeholder-note, .section.alt .count, .section.alt .empty { color: #fff; text-shadow: 0 1px 3px #00282d, 0 0 5px #00282d; }
-.cover-title, .section.alt h2 { text-shadow: 0 2px 3px #00282d, 0 0 8px #00383d; }
+.cover .lead { color: #fff; text-shadow: 0 1px 3px #00282d, 0 0 5px #00282d; }
+.cover-title { text-shadow: 0 2px 3px #00282d, 0 0 8px #00383d; }
+
+/* Fonds sobres hors couverture CRT */
+body { background: #080808; }
+#collection { background: #151515; }
+#about { background: #080808; }
+#contact { background: #151515; border-top: 1px solid #343434; }
+#contact .btn { margin-top: 8px; }
+#home, #collection, #about, #contact { scroll-margin-top: 90px; }
+footer { background: #080808; border-top: 1px solid #464646; }
+.footer-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.social-links { display: flex; flex-wrap: wrap; gap: 20px; }
+.social-links a { color: var(--muted); text-decoration: none; padding: 8px 0; }
+.social-links a:hover, .social-links a:focus-visible { color: var(--yellow); text-decoration: underline; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--yellow); outline-offset: 4px; }
