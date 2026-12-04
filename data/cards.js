@@ -6,7 +6,7 @@ const cards = [
     "year": 1985,
     "publisher": "Infogrames",
     "creator": "Dominique Girou, Philippe Nottoli, Alain Vialon",
-    "genre": "Arcade",
+    "genre": "Aventure",
     "description": "En panne au milieu de la nuit, explorez un château hanté pour délivrer la prisonnière du vampire ! Plus de 100 tableaux à explorer.",
     "front": "images/vampire-recto.webp",
     "back": "images/vampire-verso.webp"
@@ -22,5 +22,41 @@ const cards = [
     "description": "Explorez un château médiéval et déjouez ses pièges pour retrouver le trésor de l’Aigle d’Or ! Survivre à ses 64 salles est un véritable challenge.",
     "front": "images/aigle-d-or-recto.webp",
     "back": "images/aigle-d-or-verso.webp"
+  },
+  {
+    "id": "003",
+    "slug": "androides",
+    "title": "Androïdes",
+    "year": 1985,
+    "publisher": "Infogrames",
+    "creator": "W. Hennebois",
+    "genre": "Arcade",
+    "description": "Vous devez récupérer tous les colis sur chaque tableau en évitant des androïdes hostiles !",
+    "front": "images/androides-recto.webp",
+    "back": "images/androides-verso.webp"
+  },
+  {
+    "id": "004",
+    "slug": "arkanoid",
+    "title": "Arkanoid",
+    "year": 1987,
+    "publisher": "FIL",
+    "creator": "J. Higgins",
+    "genre": "Arcade",
+    "description": "Un casse-briques culte mêlant bonus, rebonds stratégiques et niveaux aux graphismes colorés.",
+    "front": "images/arkanoid-recto.webp",
+    "back": "images/arkanoid-verso.webp"
+  },
+  {
+    "id": "005",
+    "slug": "le-5eme-axe",
+    "title": "Le 5ème Axe",
+    "year": 1985,
+    "publisher": "Loriciels",
+    "creator": "D. Guillion et O. Guillion",
+    "genre": "Aventure",
+    "description": "Une aventure où exploration, combats et voyages temporels rythment une mission scientifique.",
+    "front": "images/le-5eme-axe-recto.webp",
+    "back": "images/le-5eme-axe-verso.webp"
   }
 ];
