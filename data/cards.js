@@ -58,5 +58,17 @@ const cards = [
     "description": "Une aventure où exploration, combats et voyages temporels rythment une mission scientifique.",
     "front": "images/le-5eme-axe-recto.webp",
     "back": "images/le-5eme-axe-verso.webp"
+  },
+  {
+    "id": "006",
+    "slug": "mandragore",
+    "title": "Mandragore",
+    "year": 1984,
+    "publisher": "Infogrames",
+    "creator": "M. Cecchi",
+    "genre": "Aventure",
+    "description": "Explorez dix donjons avec quatre aventuriers pour libérer le pays du joug d’un tyran maléfique.",
+    "front": "images/mandragore-recto.webp",
+    "back": "images/mandragore-verso.webp"
   }
 ];
