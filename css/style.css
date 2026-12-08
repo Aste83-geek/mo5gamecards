@@ -343,3 +343,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--yellow); outlin
   #contact .contact-layout { grid-template-columns: 1fr; }
   #contact .contact-keyboard { max-width: 280px; }
 }
+
+/* Lecteur YAME */
+#game-player { width: min(1050px, 94vw); max-width: 94vw; max-height: 94vh; overflow: auto; padding: 18px; background: #111; color: #fff; border: 1px solid #555; border-radius: 12px; }
+#game-player::backdrop { background: rgba(0,0,0,.85); }
+.game-toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-bottom:12px; }
+.game-toolbar h2 { flex:1 1 200px; margin:0; }
+.game-toolbar form { margin:0; }
+#game-frame { display:block; width:100%; height:min(65vh, 650px); border:0; background:#000; }
+#game-player a { color:inherit; text-decoration:underline; }
+
+.yame-credit { margin: 2rem 0; padding: 1.5rem; border: 1px solid currentColor; border-radius: 12px; }
+.yame-credit h3 { margin-top: 0; }
+.yame-credit .actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: flex-start; }

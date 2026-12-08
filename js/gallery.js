@@ -46,7 +46,7 @@ function render() {
       <div class="number">#${escapeHtml(card.id)} · ${escapeHtml(card.genre)}</div>
       <h3>${title}</h3>
       <p>${escapeHtml(card.publisher || "")} ${escapeHtml(card.year || "")}</p>
-      <button class="play" disabled>▶ Jouer — bientôt disponible</button>
+      <button class="play" type="button" data-play="${escapeHtml(card.id)}" ${card.game ? "" : "disabled"}>${card.game ? "▶ Jouer" : "▶ Jeu indisponible"}</button>
     </article>`;
   }).join('');
 
@@ -67,6 +67,10 @@ gallery.addEventListener('click', event => {
     detailFront.alt = 'Recto : ' + card.title + ' card';
     detailBack.src = card.back;
     detailBack.alt = 'Verso : ' + card.title + ' card';
+    const play = document.querySelector("#detail-play");
+    play.dataset.play = card.id;
+    play.disabled = !card.game;
+    play.textContent = card.game ? "▶ Jouer" : "▶ Jeu indisponible";
     cardDetail.showModal();
     return;
   }

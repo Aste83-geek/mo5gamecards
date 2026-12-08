@@ -9,7 +9,11 @@ const cards = [
     "genre": "Aventure",
     "description": "En panne au milieu de la nuit, explorez un château hanté pour délivrer la prisonnière du vampire ! Plus de 100 tableaux à explorer.",
     "front": "images/vampire-recto.webp",
-    "back": "images/vampire-verso.webp"
+    "back": "images/vampire-verso.webp",
+    "game": {
+      "file": "mo5/vampire_mo5.k7",
+      "input": "loadm\n"
+    }
   },
   {
     "id": "002",
@@ -21,7 +25,11 @@ const cards = [
     "genre": "Aventure",
     "description": "Explorez un château médiéval et déjouez ses pièges pour retrouver le trésor de l’Aigle d’Or ! Survivre à ses 64 salles est un véritable challenge.",
     "front": "images/aigle-d-or-recto.webp",
-    "back": "images/aigle-d-or-verso.webp"
+    "back": "images/aigle-d-or-verso.webp",
+    "game": {
+      "file": "mo5/l-aigle-d-or_mo5.k7",
+      "input": "run\"\"\n"
+    }
   },
   {
     "id": "003",
@@ -33,7 +41,11 @@ const cards = [
     "genre": "Arcade",
     "description": "Vous devez récupérer tous les colis sur chaque tableau en évitant des androïdes hostiles !",
     "front": "images/androides-recto.webp",
-    "back": "images/androides-verso.webp"
+    "back": "images/androides-verso.webp",
+    "game": {
+      "file": "mo5/androide-mo5.k7",
+      "input": "loadm\n"
+    }
   },
   {
     "id": "004",
@@ -45,7 +57,11 @@ const cards = [
     "genre": "Arcade",
     "description": "Un casse-briques culte mêlant bonus, rebonds stratégiques et niveaux aux graphismes colorés.",
     "front": "images/arkanoid-recto.webp",
-    "back": "images/arkanoid-verso.webp"
+    "back": "images/arkanoid-verso.webp",
+    "game": {
+      "file": "mo5/arkanoid_mo5.k7",
+      "input": "run\"\"\n"
+    }
   },
   {
     "id": "005",
@@ -57,7 +73,11 @@ const cards = [
     "genre": "Aventure",
     "description": "Une aventure où exploration, combats et voyages temporels rythment une mission scientifique.",
     "front": "images/le-5eme-axe-recto.webp",
-    "back": "images/le-5eme-axe-verso.webp"
+    "back": "images/le-5eme-axe-verso.webp",
+    "game": {
+      "file": "mo5/le-5eme-axe_mo5.k7",
+      "input": "loadm\n"
+    }
   },
   {
     "id": "006",
