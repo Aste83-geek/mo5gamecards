@@ -46,7 +46,7 @@ function render() {
       <div class="number">#${escapeHtml(card.id)} · ${escapeHtml(card.genre)}</div>
       <h3>${title}</h3>
       <p>${escapeHtml(card.publisher || "")} ${escapeHtml(card.year || "")}</p>
-      <button class="play" type="button" data-play="${escapeHtml(card.id)}" ${card.game ? "" : "disabled"}>${card.game ? "▶ Jouer avec YAME" : "▶ Jeu indisponible"}</button>
+      ${card.game ? `<a class="play" href="${escapeHtml(gameUrl(card))}" target="_blank" rel="noopener noreferrer" aria-label="Jouer à ${title} avec YAME (nouvel onglet)">▶ Jouer avec YAME</a>` : '<button class="play" type="button" disabled>▶ Jeu indisponible</button>'}
     </article>`;
   }).join('');
 
@@ -68,8 +68,15 @@ gallery.addEventListener('click', event => {
     detailBack.src = card.back;
     detailBack.alt = 'Verso : ' + card.title + ' card';
     const play = document.querySelector("#detail-play");
-    play.dataset.play = card.id;
-    play.disabled = !card.game;
+    if (card.game) {
+      play.href = gameUrl(card);
+      play.removeAttribute('aria-disabled');
+      play.setAttribute('aria-label', `Jouer à ${card.title} avec YAME (nouvel onglet)`);
+    } else {
+      play.removeAttribute('href');
+      play.setAttribute('aria-disabled', 'true');
+      play.removeAttribute('aria-label');
+    }
     play.textContent = card.game ? "▶ Jouer avec YAME" : "▶ Jeu indisponible";
     cardDetail.showModal();
     return;

@@ -9,7 +9,7 @@ Les boutons Jouer sont activés pour les jeux configurés. Lors de l’intégrat
 
 
 ## Jouer avec YAME
-Les cinq jeux répertoriés sont chargés depuis https://scemino.github.io/yame_wp/ dans une iframe. Une connexion Internet est nécessaire. Le lien de secours ouvre le lecteur dans un nouvel onglet. Mandragore reste désactivé tant qu'une source autorisée et une commande de chargement ne sont pas définies. Aucun fichier de jeu n'est ajouté au dépôt. Tester le chargement, le clavier et le plein écran dans le navigateur après déploiement.
+Les cinq jeux répertoriés sont chargés depuis https://scemino.github.io/yame_wp/ directement dans un nouvel onglet, depuis la galerie ou la carte agrandie. Une connexion Internet est nécessaire. Mandragore reste désactivé tant qu'une source autorisée et une commande de chargement ne sont pas définies. Aucun fichier de jeu n'est ajouté au dépôt. Tester le chargement et le clavier dans le navigateur après déploiement.
 
 ## Remerciements
 YAME par scemino : https://github.com/scemino/yame — https://scemino.github.io/yame_wp/ .
