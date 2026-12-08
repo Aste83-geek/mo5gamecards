@@ -8,7 +8,7 @@ Exporter les deux PNG Canva dans images/cartes/recto et verso. Modifier data/car
 Les boutons Jouer sont activés pour les jeux configurés. Lors de l’intégration, prévoir une URL permanente par slug pour les QR codes. Ne pas générer les QR définitifs avant de fixer le domaine et le chemin.
 
 
-## Jouer avec YAME
+## Jouer avec YAME sur PC
 Les cinq jeux répertoriés sont chargés depuis https://scemino.github.io/yame_wp/ directement dans un nouvel onglet, depuis la galerie ou la carte agrandie. Une connexion Internet est nécessaire. Mandragore reste désactivé tant qu'une source autorisée et une commande de chargement ne sont pas définies. Aucun fichier de jeu n'est ajouté au dépôt. Tester le chargement et le clavier dans le navigateur après déploiement.
 
 ## Remerciements

@@ -344,10 +344,26 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--yellow); outlin
   #contact .contact-keyboard { max-width: 280px; }
 }
 
-.play:not(:disabled) { background:var(--yellow); color:#080808; border-color:var(--yellow); cursor:pointer; }
-.play:not(:disabled):hover { filter:brightness(.88); }
-.play:disabled { cursor:not-allowed; }
+
 #about .lead a { color:var(--yellow); text-decoration:underline; }
 
 a.play { display:block; box-sizing:border-box; text-align:center; text-decoration:none; }
 a.play[aria-disabled="true"] { background:#242424; color:#bcbcbc; border-color:#706661; cursor:not-allowed; filter:none; }
+
+/* Boutons de jeu assortis aux actions des cartes. */
+.tile .play, #card-detail .play {
+  display: block; width: 100%; min-height: 36px; padding: 4px 8px;
+  border: 1px solid var(--border); border-radius: 4px;
+  background: #242424; color: var(--ink); font-size: .8rem;
+  font-weight: 400; line-height: 26px; text-align: center; text-decoration: none;
+}
+.tile a.play[href], #card-detail a.play[href] { cursor: pointer; }
+.tile a.play[href]:hover, #card-detail a.play[href]:hover {
+  border-color: var(--yellow); color: var(--yellow); text-decoration: none;
+}
+.tile .play:disabled, #card-detail .play[aria-disabled="true"] {
+  color: var(--muted); opacity: .65; cursor: not-allowed;
+}
+@media (max-width: 520px) {
+  .tile .play, #card-detail .play { min-height: 44px; line-height: 34px; }
+}
