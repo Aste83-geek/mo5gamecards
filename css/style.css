@@ -353,6 +353,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--yellow); outlin
 #game-frame { display:block; width:100%; height:min(65vh, 650px); border:0; background:#000; }
 #game-player a { color:inherit; text-decoration:underline; }
 
-.yame-credit { margin: 2rem 0; padding: 1.5rem; border: 1px solid currentColor; border-radius: 12px; }
-.yame-credit h3 { margin-top: 0; }
-.yame-credit .actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: flex-start; }
+
+.play:not(:disabled) { background:var(--yellow); color:#080808; border-color:var(--yellow); cursor:pointer; }
+.play:not(:disabled):hover { filter:brightness(.88); }
+.play:disabled { cursor:not-allowed; }
+#about .lead a { color:var(--yellow); text-decoration:underline; }
